@@ -3,4 +3,4 @@ dist
 dist-single
 .env
 BEWT preview.html
-outputs
+outputsoutput/
